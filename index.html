@@ -14,33 +14,35 @@
 </head>
 <body id="bodContainer" class="bg-dark">
     <div class="d-flex justify-content-center align-items-center col-12 min-vh-100"> 
-        <div class="card col-md-8 col-lg-6 col-10" id="divWeatherCard">
-            <div class="card-body">
-                <div id="divLocationFail" style="display:none">
-                    <h2 class="text-center">Could not gather location information.</h2>
-                </div>
-                <div id="divLocationSuccess">
-                    <div id="divDateTime" class="d-flex justify-content-between flex-wrap col-12"></div>
-                    <div id="divCurrentCondition" class="text-center col-12">
-                        <h3>Current Conditions</h3>
-                        <div id="divWeatherIcon"></div>
-                        <div id="divWeatherStatus"></div>
+        <main>
+            <div class="card col-md-8 col-lg-6 col-10" id="divWeatherCard">
+                <div class="card-body">
+                    <div id="divLocationFail" style="display:none">
+                        <h2 class="text-center">Could not gather location information.</h2>
                     </div>
-                    <hr />
-                    <div class="d-flex justify-content-evenly align-items-center flex-wrap col-12">
-                        <div id="divTemp" class="text-center">
-                            <div id="divTempIcon"></div>
-                            <h4 id="hedTempNum"></h4>
+                    <div id="divLocationSuccess">
+                        <div id="divDateTime" class="d-flex justify-content-between flex-wrap col-12"></div>
+                        <div id="divCurrentCondition" class="text-center col-12">
+                            <h3>Current Conditions</h3>
+                            <div id="divWeatherIcon"></div>
+                            <div id="divWeatherStatus"></div>
                         </div>
-                        <div id="divHumid" class="text-center">
-                            <h6>Humidity</h6>
-                            <div id="divHumidIcon"></div>
-                            <h4 id="hedHumidNum"></h4>
+                        <hr />
+                        <div class="d-flex justify-content-evenly align-items-center flex-wrap col-12">
+                            <div id="divTemp" class="text-center">
+                                <div id="divTempIcon"></div>
+                                <h4 id="hedTempNum"></h4>
+                            </div>
+                            <div id="divHumid" class="text-center">
+                                <h6>Humidity</h6>
+                                <div id="divHumidIcon"></div>
+                                <h4 id="hedHumidNum"></h4>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
+        </main>
     </div>
     <footer>
         <p class="text-light" id="footDataAttribution">
