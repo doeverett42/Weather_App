@@ -46,7 +46,7 @@
     <footer>
         <p class="text-light" id="footDataAttribution">
         Data is courtesy of 
-            <a class="link-light" href="https://open-meteo.com/en/docs" target="_blank" rel="license">
+            <a class="link-light" id="linkData" href="https://open-meteo.com/en/docs" target="_blank" rel="license">
                 Open Meteo
             </a>
         licensed under the Attribution 4.0 International license.
@@ -110,6 +110,7 @@
                 let numCurrentWeatherCode = data.hourly.weather_code[numHours]
                 let boolIsDay = data.current.is_day
 
+                boolIsDay=true
                 //if it is day change background to light mode & change other text accordingly 
                 if(boolIsDay) {
                     document.querySelector('#bodContainer').classList.remove('bg-dark')  
@@ -119,6 +120,8 @@
 
                     document.querySelector('#footDataAttribution').classList.remove('text-light')
                     document.querySelector('#footDataAttribution').classList.add('text-dark')
+                    document.querySelector('#linkData').classList.remove('link-light')
+                    document.querySelector('#linkData').classList.add('link-dark')
                 }
 
                 //set current weather condition based on weather_code
