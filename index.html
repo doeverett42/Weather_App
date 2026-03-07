@@ -110,7 +110,6 @@
                 let numCurrentWeatherCode = data.hourly.weather_code[numHours]
                 let boolIsDay = data.current.is_day
 
-                boolIsDay=true
                 //if it is day change background to light mode & change other text accordingly 
                 if(boolIsDay) {
                     document.querySelector('#bodContainer').classList.remove('bg-dark')  
