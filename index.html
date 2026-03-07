@@ -43,7 +43,7 @@
         </div>
     </div>
     <footer>
-        <p>
+        <p class="text-light" id="footDataAttribution">
         Data is courtesy of 
             <a href="https://open-meteo.com/en/docs" target="_blank" rel="license">
                 Open Meteo
@@ -115,6 +115,9 @@
                     document.querySelector('#bodContainer').classList.add('bg-light')  
                     
                     document.querySelector('#divWeatherCard').classList.add('bg-dark','text-light')
+
+                    document.querySelector('#footDataAttribution').classList.remove('text-light')
+                    document.querySelector('#footDataAttribution').classList.add('text-dark')
                 }
 
                 //set current weather condition based on weather_code
